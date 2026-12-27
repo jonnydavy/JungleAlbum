@@ -632,6 +632,46 @@ body::after {
   font-style: italic;
 }
 
+.readout-section {
+  margin-top: 0.85rem;
+  border-top: 1px solid rgba(184, 154, 103, 0.2);
+  padding-top: 0.7rem;
+}
+
+.readout-section summary,
+.archive-fold summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  list-style: none;
+  text-transform: uppercase;
+}
+
+.readout-section summary::-webkit-details-marker,
+.archive-fold summary::-webkit-details-marker {
+  display: none;
+}
+
+.readout-section summary::before,
+.archive-fold summary::before {
+  display: inline-block;
+  margin-right: 0.55rem;
+  content: "+";
+  color: var(--blood);
+  transition: transform 220ms ease;
+}
+
+.readout-section[open] summary::before,
+.archive-fold[open] summary::before {
+  transform: rotate(45deg);
+}
+
+.readout-section p {
+  margin-bottom: 0;
+}
+
 .movement-readout p {
   margin-top: 0.5rem;
   color: var(--text);
@@ -692,6 +732,19 @@ body::after {
 .forbidden-fruit > p:not(.eyebrow) {
   max-width: 48rem;
   color: var(--muted);
+}
+
+.archive-fold {
+  margin-top: 1rem;
+}
+
+.archive-fold[open] {
+  margin-bottom: 0.5rem;
+}
+
+.archive-fold summary {
+  border-top: 1px solid rgba(184, 154, 103, 0.2);
+  padding-top: 0.8rem;
 }
 
 .fruit-list {

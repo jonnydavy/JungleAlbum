@@ -137,13 +137,20 @@ if (movementNav) {
           <h3>${chapter.title}</h3>
           <p class="detail-label">Surface story</p>
           <p>${chapter.surface}</p>
-          <p class="detail-label">Deeper layer</p>
-          <p>${chapter.deep}</p>
-          <p class="detail-label">Context</p>
-          <p>${chapter.context}</p>
-          <p class="scripture"><span>Biblical constellation</span>${chapter.scripture}</p>
-          <p class="detail-label">Lore and echoes</p>
-          <p>${chapter.lore}</p>
+          <details class="readout-section">
+            <summary>Deeper layer</summary>
+            <p>${chapter.deep}</p>
+          </details>
+          <details class="readout-section" open>
+            <summary>Context</summary>
+            <p>${chapter.context}</p>
+          </details>
+          <details class="readout-section">
+            <summary>Biblical constellation and lore</summary>
+            <p class="scripture"><span>Biblical constellation</span>${chapter.scripture}</p>
+            <p class="detail-label">Lore and echoes</p>
+            <p>${chapter.lore}</p>
+          </details>
           <p class="fragment-line">${chapter.line}</p>
           <a class="source-link" href="${chapter.path}">Open full movement document →</a>
         </div>
