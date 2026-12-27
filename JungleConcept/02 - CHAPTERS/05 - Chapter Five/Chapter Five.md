@@ -19,6 +19,14 @@ Power discovers that the mind is easier to occupy than the body. Fear becomes a 
 
 The serpent's original deception has become an institution. Truth is divided, rewritten, and repackaged.
 
+## Surface story
+
+Power learns that controlling what people believe can be more efficient than controlling their bodies.
+
+## Deeper layer
+
+The lie no longer requires one serpent or one prophet. It reproduces through institutions, crowds, propaganda, distraction, and the mouths of people who believe they are freely choosing it.
+
 ## Lyrics and lyrical fragments
 
 > The serpent was buried beneath the altar  
@@ -30,6 +38,10 @@ The serpent's original deception has become an institution. Truth is divided, re
 - Manufactured consent
 - Propaganda and distraction
 - Esoteric priesthoods
+
+## Modern echoes
+
+Manufactured crises, mass distraction, algorithmic attention, false certainty, and the erosion of independent thought. These are narrative anxieties, not claims that every crisis is secretly coordinated.
 
 ## Visual references
 

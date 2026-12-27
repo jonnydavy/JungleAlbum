@@ -15,6 +15,14 @@ _Origin · Flesh · Instinct_
 
 Before civilization, before scripture, before the names of gods, there was flesh. The body is not divine perfection but a temporary arrangement of meat animated by hunger, reproduction, predation, and death.
 
+## Surface story
+
+The first movement introduces the animal before it has a temple, a law, or a name for God.
+
+## Deeper layer
+
+The horror is not that mankind once had an animal nature. It is that every intellectual achievement and sacred institution still contains the same organism.
+
 ## Narrative or conceptual development
 
 The first horror is the realization that beneath every sacred institution and intellectual achievement remains the same primitive organism.
@@ -32,5 +40,7 @@ The first horror is the realization that beneath every sacred institution and in
 - Ancient sacrificial rites
 
 ## Visual references
+
+Mud, teeth, carrion, cracked earth, exposed muscle, and the chimp relic.
 
 ## Unresolved ideas

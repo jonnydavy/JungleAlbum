@@ -15,6 +15,14 @@ _Greed · Sacrifice · Enslavement_
 
 Human beings become commodities. Labor becomes sacrifice. The marketplace becomes a temple, and accumulation becomes a substitute for transcendence.
 
+## Surface story
+
+The desire to possess becomes the worship of possession. The powerful consume lives through systems that appear ordinary, necessary, and permanent.
+
+## Deeper layer
+
+Mammon is the ancient animal instinct to dominate translated into currency, ownership, debt, labor, and financial hierarchy. The altar is no longer made of stone; it is built from the backs of the poor.
+
 ## Narrative or conceptual development
 
 The ancient instinct to possess and dominate has found a permanent altar.
@@ -30,6 +38,10 @@ The ancient instinct to possess and dominate has found a permanent altar.
 - The illusion of money
 - Ownership and dispossession
 - Sacrificial economies
+
+## Modern echoes
+
+Concentrated wealth, dispossession, ownership anxiety, manufactured contentment, and the cultural idea that convenience can replace independence.
 
 ## Visual references
 

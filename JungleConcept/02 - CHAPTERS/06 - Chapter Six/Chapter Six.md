@@ -19,6 +19,14 @@ The systems built to control mankind become inseparable from daily existence. Id
 
 The ancient mark becomes a modern symbol of total dependency. The beast is embedded in the machinery through which people live.
 
+## Surface story
+
+Participation in society becomes conditional on being recognized by the system.
+
+## Deeper layer
+
+The mark is used as an image of identity becoming infrastructure: biometrics, digital identity, digital wallets, cashless commerce, surveillance, automated eligibility, and social or financial permissions. The question is not whether every technology is evil, but whether practical freedom survives when essential systems become difficult to refuse.
+
 ## Lyrics and lyrical fragments
 
 > The mark was not carved into the flesh  
@@ -30,6 +38,10 @@ The ancient mark becomes a modern symbol of total dependency. The beast is embed
 - Digital identity and surveillance
 - Biometric control
 - Dependency and transhumanism
+
+## Central line
+
+You do not need to worship the Beast if you need the Beast to live.
 
 ## Visual references
 
