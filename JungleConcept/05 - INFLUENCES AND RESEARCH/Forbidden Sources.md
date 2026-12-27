@@ -16,6 +16,10 @@ These sources establish atmosphere, questions, and symbolic vocabulary. They are
 
 The biblical material is the album's skeleton, not a literal sequence of events. The lyrics should feel like fragments of a scripture that was never meant to survive.
 
+### Edition and source rule
+
+Direct biblical references and quotations use the **King James Version**. Deuterocanonical material is identified as **Apocrypha**. The Book of 1 Enoch is retained as an extra-biblical Watcher source and is labeled as such rather than folded into the KJV or Apocrypha.
+
 ## The recurring forbidden fruit
 
 The album treats the fruit of Genesis 3 as a recurring metaphor rather than a single object. Humanity repeatedly consumes a new form of knowledge, experiences expansion or transcendence, and then turns the discovery into a structure powerful enough to dominate its makers.
@@ -39,9 +43,30 @@ This is a symbolic progression, not a claim that every technology is evil or tha
 
 - Fallen intelligences and the transmission of forbidden knowledge.
 - Sacred geometry, the Tree of Life, broken vessels, alchemical transformation, and corrupted creation.
+- The sacred mushroom and the cross as a contested artistic pairing: death, rebirth, vision, incarnation, and the attempt to read altered consciousness through Christian symbols. This is a research question and visual metaphor, not an established account of Christian origins.
 - Ritual sacrifice as a pattern of exchange: something is offered so a system can continue.
 - The body as territory and the self as a vessel that can be occupied, measured, or remade.
 - Civilization as an elaborate extension of instinct rather than proof that instinct has disappeared.
+
+## Suggested research sources
+
+These works are research leads for atmosphere, history, philosophy, and questions surrounding consciousness. They are not requirements for every movement, and their claims should not be treated as settled evidence.
+
+- **Terence McKenna, _Food of the Gods_:** sacred plants, altered states, and the speculative stoned ape framework.
+- **Brian Muraresku, _The Immortality Key_:** contested theories about psychedelics, the Eleusinian rites, and early Christian ritual.
+- **Mircea Eliade, _Shamanism: Archaic Techniques of Ecstasy_:** ritual ascent, initiation, sacrifice, and altered states across religious traditions.
+- **Aldous Huxley, _The Doors of Perception_:** perception, vision, and the experience of the divine through altered consciousness.
+- **Julian Jaynes, _The Origin of Consciousness in the Breakdown of the Bicameral Mind_:** the possibility of ancient minds experiencing inner commands as the voices of gods.
+- **Carl Jung, _Man and His Symbols_:** archetypes, dreams, the unconscious, and recurring images that can connect the mushroom, cross, serpent, eye, and artificial face.
+
+The project uses these sources as a second layer beneath the simple story. The surface remains clear: an animal discovers knowledge, mistakes power for godhood, and creates an inheritance that consumes it.
+
+## Literary and cinematic atmosphere
+
+- **Harlan Ellison, _I Have No Mouth, and I Must Scream_:** artificial intelligence as a prison, the loss of agency, the speaking machine, and consciousness trapped inside a system built by its makers. The project draws on the existential premise, not the text or characters.
+- **Paddy Chayefsky, _Altered States_:** altered consciousness, regression, ego-death, the body as an unstable vessel, and the terror of returning from a vision changed. It supports the album's mushroom and forbidden-fruit layer without making psychedelic experience a simple answer.
+
+These works deepen two different chambers: _Altered States_ belongs most closely to the descent into vision and transformation; Ellison's story belongs most closely to the artificial image and the final inheritance. Neither replaces the biblical skeleton.
 
 ## Modern anxieties and artistic echoes
 

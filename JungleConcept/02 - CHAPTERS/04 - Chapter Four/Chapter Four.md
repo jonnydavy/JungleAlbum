@@ -7,7 +7,7 @@ status: working-draft
 
 # Mammon: The God of Currency
 
-_Greed · Sacrifice · Enslavement_
+_Industry · Currency · Enslavement_
 
 **Biblical constellation:** Matthew 6:24 · Revelation 18:9–19 · Micah 2:1–2
 

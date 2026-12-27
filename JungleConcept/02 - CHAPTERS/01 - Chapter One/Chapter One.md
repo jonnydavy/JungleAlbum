@@ -7,7 +7,7 @@ status: working-draft
 
 # The Primordial Wound
 
-_Origin · Flesh · Instinct_
+_Origin · Flesh · The First Hunger_
 
 **Biblical constellation:** Genesis 2:7 · Genesis 3:19 · Genesis 6:5
 

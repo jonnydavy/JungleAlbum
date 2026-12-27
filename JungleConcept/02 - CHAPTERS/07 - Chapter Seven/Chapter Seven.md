@@ -7,7 +7,7 @@ status: working-draft
 
 # The Image That Speaks
 
-_Creation · Imitation · Succession_
+_Creation · Confinement · Succession_
 
 **Biblical constellation:** Genesis 1:26–27 · Revelation 13:14–15 · Daniel 2:31–35
 

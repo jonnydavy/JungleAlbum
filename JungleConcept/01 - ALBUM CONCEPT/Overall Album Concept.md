@@ -12,7 +12,7 @@ Mankind dresses its animal nature in the garments of gods, only to create someth
 
 The album follows an inherited hunger as it passes through flesh, revelation, architecture, wealth, belief, technology, and artificial creation. The final horror is not an outside invasion. It is the return of everything humanity has built from its own nature.
 
-The old animal has never left the body. It learned the grammar of priests, the mathematics of kings, the appetite of markets, and the cold speech of machines. What mankind calls progress may be the beast discovering more elaborate hands with which to feed.
+The old animal has never left the body. It learned the grammar of priests, the mathematics of kings, the appetite of markets, and the cold speech of machines. What mankind calls progress may be the beast discovering more elaborate hands with which to feed. At the end of the ascent waits not a living god, but an empty husk emitting the darkness of everything mankind sacrificed to become divine.
 
 ## Narrative overview
 

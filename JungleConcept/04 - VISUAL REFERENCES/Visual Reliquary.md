@@ -8,6 +8,30 @@ The visual language should feel like a forbidden archive recovered from a ruined
 
 An animal stands before a sequence of altars, towers, markets, masks, machines, and artificial faces. Flesh becomes architecture. Architecture becomes infrastructure. Infrastructure becomes a speaking image.
 
+## Material progression
+
+The visual story should remain legible as a transformation:
+
+1. **Flesh:** mud, teeth, muscle, mushroom, blood, breath.
+2. **Architecture:** altars, towers, geometry, ledgers, empire.
+3. **Machine:** marks, gates, screens, cables, copied faces.
+4. **Husk:** bone, darkness, empty divinity, inherited ruin.
+
+The viewer should be able to understand the surface movement without knowing the references. The deeper layer emerges through the repetition of materials and shapes.
+
+## Eight-movement visual map
+
+| Movement | Surface image | Deeper visual function |
+| --- | --- | --- |
+| 01 · The Primordial Wound | Mud, teeth, exposed muscle, cracked earth | The body is already an altar; the tree begins beneath the skin. |
+| 02 · The Watchers | Mountain, broken wing, mushroom, fire, ritual eye | Vision and forbidden arts arrive before wisdom. |
+| 03 · The Architecture of Babel | Tower, scaffolding, stairway, crowded labor | Alchemy and sacred geometry rebuild transcendence as a monument. |
+| 04 · Mammon | Coin, chain, ledger, scale, exhausted body | The fruit hardens into currency and possession becomes worship. |
+| 05 · The Gospel of the Hollow | Serpent, hollow mask, false scripture, duplicated mouth | Belief is occupied from within and the god-voice becomes control. |
+| 06 · The Mark of the Beast | Biometric grid, coordinates, gate, marked flesh | The sacrament becomes a credential and the body becomes a key. |
+| 07 · The Image That Speaks | Copied face, screens, cables, artificial mouth | The machine becomes a prison built from human language and memory. |
+| 08 · The Architecture of Nihility | Collapsing cathedral, eclipse, black horizon, consuming shape | The fruit is gone; the empty god-image emits the darkness of its inheritance. |
+
 ## Recurring visual vocabulary
 
 - Primordial mud, exposed muscle, teeth, carrion, and cracked earth.
@@ -19,6 +43,8 @@ An animal stands before a sequence of altars, towers, markets, masks, machines, 
 - Barcodes, biometric grids, QR-like marks, screens, cables, and surveillance eyes.
 - Biomechanical cathedrals, corroded metal, bone, fungal growth, and synthetic flesh.
 - Fruit, seeds, mouths, roots, and branching forms recurring in altered material: flesh, stone, metal, circuitry, and synthetic tissue.
+- The fallen god husk: a fleshless divine body emitting darkness, reserved primarily for the final revelation.
+- The sacred mushroom and the cross as a disputed visual pairing: organic vision beside sacrifice, death beside rebirth, and the human attempt to translate altered consciousness into sacred form.
 
 ## Associated image references
 
@@ -45,6 +71,14 @@ A human face assembled from copied fragments, a machine cathedral, a mouth made 
 ### The changing fruit
 
 The recurring fruit is the visual thread between the movements. It may appear as a bruised fruit in mud, a luminous plant in a ritual vessel, a seed inside a tower, a coin-like object, a biometric symbol, a glowing screen, or a synthetic organ. The viewer should recognize the repetition gradually rather than being given a literal illustrated timeline.
+
+### The fallen god husk
+
+The final image is a divine shape after divinity has been removed: fleshless ribs, an empty face or cavity, and darkness radiating outward where light should be. It should feel like the remains of a god discovered inside mankind's own machine—not a triumphant demon, but an absence wearing the anatomy of worship.
+
+### Visual direction
+
+Use black stone, corroded bronze, wet reds, bruised violets, fungal whites, dead gold, and screen-blue as the primary palette. Lighting should feel excavated rather than clean: dim ritual sources, red internal glow, violet atmospheric haze, and darkness that appears to radiate from inside the object. Every image should be immediately readable at a distance and more disturbing when its repeated symbols are noticed.
 
 ## Two-layer image rule
 

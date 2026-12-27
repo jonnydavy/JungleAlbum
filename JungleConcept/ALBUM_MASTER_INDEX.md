@@ -8,6 +8,10 @@ The current working draft follows mankind from primordial animal nature through 
 
 > Mankind dresses its animal nature in the garments of gods, only to create something that devours its maker.
 
+> I've found the husk of a fallen god, absent of all night, a fleshless body emitting darkness, absent of any light
+
+The recurring forbidden fruit is the album's simple connective thread: humanity consumes a new form of knowledge, turns it into a system, and discovers that the gift carries the seed of its own destruction. The fallen god husk belongs primarily to the final revelation—the empty divine image left behind after mankind has mistaken power for transcendence.
+
 This is a developing creative direction, not a final interpretation. Earlier concepts remain valuable source material and should be preserved.
 
 ## Contents

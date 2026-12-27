@@ -7,7 +7,7 @@ status: working-draft
 
 # The Gnosis of the Fallen
 
-_Forbidden knowledge · The Watchers · Transgression_
+_Forbidden knowledge · Sacred intoxication · The Watchers_
 
 **Biblical constellation:** Genesis 3:1–7 · Genesis 6:1–4 · 1 Enoch 8:1–3
 

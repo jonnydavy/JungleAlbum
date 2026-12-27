@@ -17,6 +17,10 @@ Humanity eats from the forbidden tree throughout history. The first fruit opens 
 > The fruit changes  
 > The transgression remains
 
+> I've found the husk of a fallen god, absent of all night, a fleshless body emitting darkness, absent of any light
+
+This is preserved original developing material. Its punctuation, wording, and ambiguity remain open for the author to shape.
+
 > We ate the vision  
 > We forged the vision  
 > We built the vision  

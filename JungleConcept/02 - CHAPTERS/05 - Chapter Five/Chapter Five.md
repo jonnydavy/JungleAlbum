@@ -7,7 +7,7 @@ status: working-draft
 
 # The Gospel of the Hollow
 
-_Deception · Belief · Control_
+_Belief · The Hollow Mind · Control_
 
 **Biblical constellation:** Genesis 3:1–5 · 2 Thessalonians 2:9–12 · Matthew 24:24
 
